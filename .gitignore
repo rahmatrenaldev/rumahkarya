@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Template development
+theming-kit.html
+
+# Logs
+*.log
+
+# Operating System
+.DS_Store
+Thumbs.db

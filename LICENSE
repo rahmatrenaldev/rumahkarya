@@ -1,0 +1,23 @@
+RumahKarya
+RumahKarya merupakan proyek pengembangan website yang berfokus pada layanan tukang dan kebutuhan pekerjaan rumah.
+
+Tentang Proyek
+
+Website ini dikembangkan untuk menjadi platform yang memudahkan pengguna dalam mengenal dan menemukan layanan tukang untuk berbagai kebutuhan rumah.
+
+Teknologi
+- HTML
+- Bootstrap 5
+- CSS / Sass
+- JavaScript
+- Node.js dan npm
+
+Status Pengembangan
+**Tahap:** Pengembangan tampilan awal (Frontend).
+Fitur dan fungsionalitas website akan dikembangkan secara bertahap.
+
+Pengembang
+Renaldi
+
+Lisensi
+Proyek ini dikembangkan menggunakan template yang berlisensi MIT. Lihat file LICENSE untuk informasi lisensi dan atribusi.
